@@ -253,7 +253,10 @@ export default function Checker() {
                 </p>
               )}
             {result.scores.length === 1 && (
-              <p className="footnote">The transformer isn&apos;t loaded on the server, so this is the baseline alone.</p>
+              <p className="footnote">
+                This server runs the baseline only, to fit a free host. Run the project locally to compare it with
+                the fine-tuned transformers.
+              </p>
             )}
 
             {result.label === "scam" ? (

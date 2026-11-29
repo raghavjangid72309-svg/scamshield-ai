@@ -1,4 +1,6 @@
-export const API_URL = (process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000").replace(/\/$/, "");
+// Render passes a bare host name (no protocol), so add https:// when it's missing.
+const rawApi = (process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000").replace(/\/$/, "");
+export const API_URL = /^https?:\/\//.test(rawApi) ? rawApi : `https://${rawApi}`;
 
 export type Signal = { phrase: string; weight: number };
 export type ModelScore = { name: string; scam_probability: number; label: "scam" | "safe" };

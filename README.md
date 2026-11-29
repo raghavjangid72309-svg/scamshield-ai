@@ -118,6 +118,15 @@ cd web && npm install && npm run sync-metrics && npm run dev
 
 The web app reads the API address from `NEXT_PUBLIC_API_URL` (default `http://localhost:8000`). The API allows browser requests from the origins in `SCAMSHIELD_ORIGINS`.
 
+### Deploying (Render)
+
+[render.yaml](render.yaml) is a Render Blueprint with two free services:
+
+- **scamshield-api**: Python web service, `uvicorn api.main:app`, installed from the slim [api/requirements.txt](api/requirements.txt) (no torch). Render's free instance has 512 MB of RAM, so the deployed API serves the TF-IDF model, which is also the model with the best validation F1. It uses about 200 MB. The fine-tuned transformers need 1–2 GB and run locally.
+- **scamshield-web**: static site built with `next build` (static export) from `web/`.
+
+Each service learns the other's address from the Blueprint (`NEXT_PUBLIC_API_URL`, `SCAMSHIELD_ORIGINS`). In Render: **New → Blueprint**, pick this repo, then **Apply**. The free API sleeps after 15 minutes idle, so the first check after a pause takes about 30 seconds.
+
 ### API
 
 ```bash

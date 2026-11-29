@@ -1,0 +1,8 @@
+# Slim serving dependencies (no torch): fits Render's free 512 MB instance.
+# scikit-learn must match the version that trained ml/models/baseline_tfidf_lr.joblib.
+scikit-learn==1.9.1
+scipy==1.18.1
+numpy==2.5.5
+joblib==1.6.0
+fastapi==0.165.0
+uvicorn[standard]==0.55.0

@@ -1,0 +1,32 @@
+# Render Blueprint: API (Python web service) + website (static site), both on the free plan.
+# The free instance has 512 MB of RAM, so the API serves the TF-IDF model only; the fine-tuned
+# transformers (1-2 GB with torch) are for local runs. See README "Deploying".
+services:
+  - type: web
+    name: scamshield-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r api/requirements.txt
+    startCommand: uvicorn api.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: SCAMSHIELD_ORIGINS
+        fromService:
+          type: web
+          name: scamshield-web
+          property: host
+
+  - type: web
+    name: scamshield-web
+    runtime: static
+    rootDir: web
+    buildCommand: npm ci && npm run build
+    staticPublishPath: out
+    envVars:
+      - key: NEXT_PUBLIC_API_URL
+        fromService:
+          type: web
+          name: scamshield-api
+          property: host
