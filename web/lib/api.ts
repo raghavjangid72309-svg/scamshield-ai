@@ -1,6 +1,8 @@
-// Render passes a bare host name (no protocol), so add https:// when it's missing.
+// Render's Blueprint passes the service's short name (e.g. "scamshield-api-zgkx"), with no
+// protocol or domain, so complete it to https://<name>.onrender.com.
 const rawApi = (process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000").replace(/\/$/, "");
-export const API_URL = /^https?:\/\//.test(rawApi) ? rawApi : `https://${rawApi}`;
+const withDomain = /^https?:\/\//.test(rawApi) || rawApi.includes(".") ? rawApi : `${rawApi}.onrender.com`;
+export const API_URL = /^https?:\/\//.test(withDomain) ? withDomain : `https://${withDomain}`;
 
 export type Signal = { phrase: string; weight: number };
 export type ModelScore = { name: string; scam_probability: number; label: "scam" | "safe" };

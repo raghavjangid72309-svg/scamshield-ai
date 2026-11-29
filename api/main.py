@@ -44,8 +44,9 @@ async def lifespan(_: FastAPI):
 app = FastAPI(title="ScamShield API", version="1.0.0", lifespan=lifespan)
 app.add_middleware(
     CORSMiddleware,
-    # Render passes a bare host name; accept "host" or full origins, comma-separated.
-    allow_origins=[o if o.startswith("http") else f"https://{o}" for o in
+    # Render's Blueprint passes the short service name ("scamshield-web-ta0t"); complete it to
+    # https://<name>.onrender.com. Full origins are used as given. Comma-separated.
+    allow_origins=[o if o.startswith("http") else f"https://{o if '.' in o else o + '.onrender.com'}" for o in
                    os.getenv("SCAMSHIELD_ORIGINS",
                              "http://localhost:3100,http://127.0.0.1:3100,http://localhost:3000").split(",")],
     allow_methods=["GET", "POST"],
