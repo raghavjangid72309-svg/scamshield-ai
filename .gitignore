@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+# raw downloads are fetched by ml/download_data.sh; trained weights are large (500 MB)
+ml/data/raw/
+ml/models/scamshield-*/
+ml/reports_train.log
+web/node_modules/
+web/.next/
+web/next-env.d.ts

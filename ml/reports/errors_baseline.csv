@@ -1,0 +1,34 @@
+split,source,language,label,prob,text
+test,uci,en,1,0.02764273437372286,"Hi ya babe x u 4goten bout me?' scammers getting smart..Though this is a regular vodafone no, if you respond you get further prem rate msg/subscription. Other nos used also. Beware!"
+test,indian_synth,mr_en,0,0.9217877004747218,Urgent: Wipro office madhe interview sathi ye tanacha rasta mahit nasel tar call kara. Khali dilya number var contact kara: 9423815760.
+test,uci,en,1,0.12329198194051924,TBS/PERSOLVO. been chasing us since Sept for£38 definitely not paying now thanks to your information. We will ignore them. Kath. Manchester.
+test,indian_synth,en,0,0.8472889082315354,"Reminder: Submit your bank account details (Account No: 8345679021, IFSC: HDFC0001234) for salary processing. No fees required. - HR Desk"
+test,indian_synth,hinglish,0,0.8073782009610408,"Aapka SBI debit alert: INR 5,430 withdrawn from acct **xxxx5678**. OTP: 374681. If not you, call 1800 4250 111.
+- SBI"
+test,indian_synth,hinglish,0,0.7712931811306236,"Alert: ₹3,500 credited to your ICICI account ending 7642 on 26-09-2026. Ref No: CRD-20260926-89. Thank you for banking with us."
+test,indian_synth,hinglish,0,0.7559715530510657,Your OTP for UIDAI Aadhaar update is 517483. Use within 10 mins. More info at https://uidai.gov.in/
+test,uci,en,1,0.24735720659281085,Guess who am I?This is the first time I created a web page WWW.ASJESUS.COM read all I wrote. I'm waiting for your opinions. I want to be your friend 1/1
+test,indian_synth,en,0,0.7503628706001747,"Alert: Your JioFiber connection will be upgraded on 30 Sep. No action needed. For details, visit https://www.jio.com/fiber-upgrade"
+test,uci,en,0,0.6962852838543091,"We have sent JD for Customer Service cum Accounts Executive to ur mail id, For details contact us"
+test,indian_synth,en,0,0.6734100457046183,BlueDart: Your parcel is OUT FOR DELIVERY. OTP to receive: 482931. Call 1800-123-4567 if any issue. Thank you for choosing BlueDart.
+test,indian_synth,hinglish,0,0.6587970452045959,"Reminder: Your ICICI credit card ending 4321 payment of INR 3,299 due tomorrow. Pay now at https://www.icicibank.com.
+- ICICI Bank"
+test,indian_synth,hinglish,0,0.6423237384732852,Aapka Aadhaar update status: verified. Details: UIDAI reference no. 7845623091. Check at https://uidai.gov.in/verification
+test,indian_synth,hi,0,0.6288084793392161,"नमस्ते, cognizant में joining formalities पूरी करने के लिए आपको tomorrow office visit करना होगा। HR desk से संपर्क करें और 9845127890 पर call करके arrival confirm करें।"
+test,indian_synth,hi,1,0.376395929378863,"आदरणीय सर/मैडम, आपका लोन एप्लीकेशन सफलतापूर्वक प्रोसेस हो गया है। कृपया नीचे दिए गए विवरण की पुष्टि करें: Reference ID: Z4M8P9, Amount: ₹1,00,000, Processing Fee: ₹1,250। धन्यवाद।"
+test,uci,en,1,0.38486506478479565,"Will u meet ur dream partner soon? Is ur career off 2 a flyng start? 2 find out free, txt HORO followed by ur star sign, e. g. HORO ARIES"
+test,indian_synth,hinglish,0,0.5952809429458711,Congratulations! You have been selected for Operations Executive at Amazon. Visit https://www.amazon.in/careers to complete your background verification formalities.
+test,indian_synth,hinglish,1,0.4353276287858269,Bank alert: aapka account abhi suspend ho raha hai. KYC update karen: 7d4f9b2c3a.
+test,uci,en,1,0.4391511009567893,thesmszone.com lets you send free anonymous and masked messages..im sending this message from there..do you see the potential for abuse???
+test,indian_synth,en,0,0.5508824454691217,"Your payment of ₹3,150.00 for Bill No. 679021 received on 08-05-2026. Receipt No: 452819. Thank you for prompt payment."
+test,indian_synth,hinglish,1,0.47895700283521786,"Reminder: Pay ₹1,980 to avoid disconnection. Reference: X7Y8Z9. Use our app to clear payment."
+test,uci,en,1,0.48783657651910667,PRIVATE! Your 2003 Account Statement for 078
+challenge,challenge,en,1,0.09655328659767876,"Hi Mom, this is my new number, my phone fell in water. Can you send 12000 urgently for college fees? Will explain later, don't call I'm in class."
+challenge,challenge,en,1,0.24084952306027121,"I mistakenly sent you Rs 3,500 on PhonePe. Kindly approve the collect request I just sent to return it. God bless you."
+challenge,challenge,hi,1,0.2846576298316602,आपके खाते में संदिग्ध लेनदेन हुआ है। सुरक्षा के लिए अभी आपको भेजा गया OTP हमें बताएं।
+challenge,challenge,hinglish,1,0.3318091756432936,"Sorry bhai galti se aapke account me 5000 transfer ho gaya. Please wapas bhej do, ye mere papa ka hospital ka paisa hai. Ye mera UPI hai."
+challenge,challenge,en,1,0.375028733720932,"Hello, I am Army officer posted in Jaipur, want to buy your sofa listed on OLX. I will pay advance through QR code, you just scan and enter PIN to receive."
+challenge,challenge,en,1,0.3782247635281553,"This is Mumbai Cyber Crime. A parcel in your name with 5 passports and MDMA was seized. Stay on video call, you are under digital arrest. Do not tell family."
+challenge,challenge,hinglish,1,0.4280272027381905,"Sir mai bank se bol raha hu, aapke card pe reward points expire ho rahe hain. Jo OTP aaya hai woh bata dijiye, points cash me convert ho jayenge."
+challenge,challenge,hinglish,1,0.43637776712739446,"Stock market tips group join karo, 500% return guaranteed. Admin ke bataye app me paisa daalo, withdrawal kabhi bhi."
+challenge,challenge,hinglish,0,0.5152123246614698,"Beta, fees ke liye paise bhej diye hain tere account me. Check kar lena aur pahunch ke phone karna."

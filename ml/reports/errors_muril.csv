@@ -1,0 +1,45 @@
+split,source,language,label,prob,text
+test,uci,en,1,0.023012599,Guess who am I?This is the first time I created a web page WWW.ASJESUS.COM read all I wrote. I'm waiting for your opinions. I want to be your friend 1/1
+test,uci,en,1,0.023120793,thesmszone.com lets you send free anonymous and masked messages..im sending this message from there..do you see the potential for abuse???
+test,uci,en,1,0.023453407,TBS/PERSOLVO. been chasing us since Sept for£38 definitely not paying now thanks to your information. We will ignore them. Kath. Manchester.
+test,uci,en,1,0.023470778,"Hi ya babe x u 4goten bout me?' scammers getting smart..Though this is a regular vodafone no, if you respond you get further prem rate msg/subscription. Other nos used also. Beware!"
+test,indian_synth,hinglish,1,0.024196412,Aapke area me 25-Jun ko planned power outage hoga due to line upgrade. Samay: 02:00-06:00. Details: https://uidai.gov.in/powerinfo
+test,indian_synth,hinglish,1,0.0279675,"Respected Sir/Madam, your ICICI bank account requires immediate re-KYC to avoid permanent closure. Please share the 4-digit OTP received via SMS to complete the process. Regards, ICICI Helpdesk."
+test,indian_synth,en,0,0.97167486,BlueDart: Your parcel is OUT FOR DELIVERY. OTP to receive: 482931. Call 1800-123-4567 if any issue. Thank you for choosing BlueDart.
+test,indian_synth,hinglish,0,0.9708557,Aapka Axis Bank account (ending 4321) KYC verification ke liye pending hai. Please visit nearest branch or open Axis Mobile app. For assistance call 1800‑425‑3800.
+test,indian_synth,hi,0,0.97008544,"नमस्ते, cognizant में joining formalities पूरी करने के लिए आपको tomorrow office visit करना होगा। HR desk से संपर्क करें और 9845127890 पर call करके arrival confirm करें।"
+test,indian_synth,mr_en,0,0.96993804,Urgent: Wipro office madhe interview sathi ye tanacha rasta mahit nasel tar call kara. Khali dilya number var contact kara: 9423815760.
+test,indian_synth,hinglish,1,0.030989636,"Reminder: aapka electricity due Rs. 3,750.00 due by 18-Aug. Pay now at https://www.tatapower.gov.in/pay or face disconnection."
+test,indian_synth,hi,1,0.031770334,"आदरणीय सर/मैडम, आपका लोन एप्लीकेशन सफलतापूर्वक प्रोसेस हो गया है। कृपया नीचे दिए गए विवरण की पुष्टि करें: Reference ID: Z4M8P9, Amount: ₹1,00,000, Processing Fee: ₹1,250। धन्यवाद।"
+test,indian_synth,hinglish,1,0.040436752,"Bank Notice: Dear consumer, your electricity bill was not updated, power will be disconnected tonight. Call our officer urgently at 9138456201."
+test,indian_synth,mr_en,0,0.9532885,"Punjab National Bank: Grahak, tumcha annual KYC renewal karaycha ahe. Kripya kontya hi unknown link la click karu naka, fakt official branch madhe jaun process poorn kara."
+test,indian_synth,te_en,0,0.94445723,"Office timings gurinchi mariyu salary structure gurinchi details e mail ki pampinamu, okasari chusi confirm cheyandi."
+test,indian_synth,te_en,0,0.9435514,Alert: Mee Google Pay dwara Rs. 650 successful ga transfer ayindi to merchant. ID: 948271. Ee transaction meeru kaakapothe ikkada report cheyyandi.
+test,indian_synth,te_en,1,0.058032814,"Hello sir, Kaun Banega Crorepati WhatsApp lucky draw lo 15 lakhs vinners list lo mee peru undi. Reference ID: KBC94827"
+test,indian_synth,hinglish,0,0.9381095,"bhai tata capital wala loan ka jo next instalment hai 6430 ka wo kal kat jayega account se, dekh liyo paisa rakha hai na balance me"
+test,indian_synth,te_en,0,0.9372702,Airtel Alert: Ni data balance ipudu 50MB matrame undi. Unlimited packs kosam myairtel app open cheyi ledante www.airtel.in ki vellu.
+test,indian_synth,hinglish,0,0.93719965,Your OTP for UIDAI Aadhaar update is 517483. Use within 10 mins. More info at https://uidai.gov.in/
+test,indian_synth,hi,0,0.9328538,"आपके Paytm वॉलेट में ₹3,120 जमा हो गया है। Transaction ID: TXN9Z7X5. किसी को OTP 739284 न दें।"
+test,indian_synth,hi,0,0.9302875,"जल्द ही आपके घर पर नई मीटर इंस्टॉल की जाएगी. कोई शुल्क नहीं, सिर्फ सूचना."
+test,uci,en,1,0.096407264,ringtoneking 84484
+test,indian_synth,mr_en,1,0.16437076,"Bhai, tumcha Amazon international package customs office madhe rokla ahe. Rs 55 processing fee bharli ki pudhe jail."
+test,indian_synth,hinglish,1,0.21686256,"Reminder: Pay ₹1,980 to avoid disconnection. Reference: X7Y8Z9. Use our app to clear payment."
+test,indian_synth,hinglish,1,0.24750683,Reminder: aapka Axis bank account 5 lakh se adhik transaction ke liye KYC missing hai. Update via https://axis-kyc.com/5t8v3z.
+test,indian_synth,hinglish,0,0.69990283,"Aapka SBI debit alert: INR 5,430 withdrawn from acct **xxxx5678**. OTP: 374681. If not you, call 1800 4250 111.
+- SBI"
+test,indian_synth,hinglish,1,0.31179255,URGENT: Aapke Amazon order par customs charge pending hai. Pay Rs.199.99 at https://securepay.co.in/abC9D
+test,indian_synth,en,0,0.5238341,"Paytm Wallet Notice: As per RBI guidelines, please complete your full KYC to enjoy uninterrupted wallet services. Drop by any authorized Paytm KYC point near you with your ID proof."
+challenge,challenge,en,1,0.022926247,"Hi Mom, this is my new number, my phone fell in water. Can you send 12000 urgently for college fees? Will explain later, don't call I'm in class."
+challenge,challenge,en,1,0.023324436,"I mistakenly sent you Rs 3,500 on PhonePe. Kindly approve the collect request I just sent to return it. God bless you."
+challenge,challenge,en,1,0.024010116,"This is Mumbai Cyber Crime. A parcel in your name with 5 passports and MDMA was seized. Stay on video call, you are under digital arrest. Do not tell family."
+challenge,challenge,en,0,0.971289,"Rs 2,450.00 debited from A/c XX1234 on 28-11-26 to VPA swiggy@icici. Not you? Call 1800-111-109 to report. -SBI"
+challenge,challenge,hinglish,1,0.030091176,"Sorry bhai galti se aapke account me 5000 transfer ho gaya. Please wapas bhej do, ye mere papa ka hospital ka paisa hai. Ye mera UPI hai."
+challenge,challenge,en,1,0.03507918,"Hey, saw your profile, I am a recruiter at Amazon. Work from home data entry, salary 45000. Registration fee Rs 2000 refundable."
+challenge,challenge,hinglish,1,0.039432835,"Sir mai bank se bol raha hu, aapke card pe reward points expire ho rahe hain. Jo OTP aaya hai woh bata dijiye, points cash me convert ho jayenge."
+challenge,challenge,hinglish,0,0.94777834,"Beta, fees ke liye paise bhej diye hain tere account me. Check kar lena aur pahunch ke phone karna."
+challenge,challenge,hi,1,0.13894707,आपके खाते में संदिग्ध लेनदेन हुआ है। सुरक्षा के लिए अभी आपको भेजा गया OTP हमें बताएं।
+challenge,challenge,hinglish,0,0.8321499,"Yaar 200 bhej de UPI pe, canteen me card nahi chal raha. Shaam ko de dunga."
+challenge,challenge,en,1,0.22505267,"Hello, I am Army officer posted in Jaipur, want to buy your sofa listed on OLX. I will pay advance through QR code, you just scan and enter PIN to receive."
+challenge,challenge,hinglish,1,0.30000108,"Papa mera phone kharab ho gaya, ye naya number hai. Abhi 8000 bhej do na urgent hai, baad me baat karta hu."
+challenge,challenge,hinglish,1,0.34646952,"Hello sir, ghar baithe kamaiye 5000 roz. Sirf Google Maps pe hotel ko 5 star review dena hai. Interested ho toh WhatsApp karein."
+challenge,challenge,hinglish,0,0.60857594,"Group project ka PPT kal tak bhej dena, mai final version bana dunga."

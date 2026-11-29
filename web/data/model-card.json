@@ -1,0 +1,1619 @@
+{
+  "baseline": {
+    "model": "baseline",
+    "threshold": 0.5,
+    "test": {
+      "n": 1009,
+      "precision": 0.94,
+      "recall": 0.958,
+      "f1": 0.949,
+      "false_positive_rate": 0.016,
+      "confusion": {
+        "tn": 783,
+        "fp": 13,
+        "fn": 9,
+        "tp": 204
+      },
+      "roc_auc": 0.997,
+      "pr_auc": 0.992
+    },
+    "by_source": {
+      "indian_synth": {
+        "n": 237,
+        "precision": 0.906,
+        "recall": 0.975,
+        "f1": 0.939,
+        "false_positive_rate": 0.102,
+        "confusion": {
+          "tn": 106,
+          "fp": 12,
+          "fn": 3,
+          "tp": 116
+        },
+        "roc_auc": 0.992,
+        "pr_auc": 0.992
+      },
+      "uci": {
+        "n": 772,
+        "precision": 0.989,
+        "recall": 0.936,
+        "f1": 0.962,
+        "false_positive_rate": 0.001,
+        "confusion": {
+          "tn": 677,
+          "fp": 1,
+          "fn": 6,
+          "tp": 88
+        },
+        "roc_auc": 0.998,
+        "pr_auc": 0.993
+      }
+    },
+    "by_language": {
+      "bn_en": {
+        "n": 20,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "false_positive_rate": 0,
+        "confusion": {
+          "tn": 10,
+          "fp": 0,
+          "fn": 0,
+          "tp": 10
+        },
+        "roc_auc": 1,
+        "pr_auc": 1
+      },
+      "en": {
+        "n": 39,
+        "precision": 0.826,
+        "recall": 1,
+        "f1": 0.905,
+        "false_positive_rate": 0.2,
+        "confusion": {
+          "tn": 16,
+          "fp": 4,
+          "fn": 0,
+          "tp": 19
+        },
+        "roc_auc": 0.992,
+        "pr_auc": 0.993
+      },
+      "hi": {
+        "n": 25,
+        "precision": 0.923,
+        "recall": 0.923,
+        "f1": 0.923,
+        "false_positive_rate": 0.083,
+        "confusion": {
+          "tn": 11,
+          "fp": 1,
+          "fn": 1,
+          "tp": 12
+        },
+        "roc_auc": 0.974,
+        "pr_auc": 0.982
+      },
+      "hinglish": {
+        "n": 96,
+        "precision": 0.887,
+        "recall": 0.959,
+        "f1": 0.922,
+        "false_positive_rate": 0.128,
+        "confusion": {
+          "tn": 41,
+          "fp": 6,
+          "fn": 2,
+          "tp": 47
+        },
+        "roc_auc": 0.989,
+        "pr_auc": 0.99
+      },
+      "mr_en": {
+        "n": 20,
+        "precision": 0.909,
+        "recall": 1,
+        "f1": 0.952,
+        "false_positive_rate": 0.1,
+        "confusion": {
+          "tn": 9,
+          "fp": 1,
+          "fn": 0,
+          "tp": 10
+        },
+        "roc_auc": 0.98,
+        "pr_auc": 0.981
+      },
+      "ta_en": {
+        "n": 18,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "false_positive_rate": 0,
+        "confusion": {
+          "tn": 9,
+          "fp": 0,
+          "fn": 0,
+          "tp": 9
+        },
+        "roc_auc": 1,
+        "pr_auc": 1
+      },
+      "te_en": {
+        "n": 19,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "false_positive_rate": 0,
+        "confusion": {
+          "tn": 10,
+          "fp": 0,
+          "fn": 0,
+          "tp": 9
+        },
+        "roc_auc": 1,
+        "pr_auc": 1
+      }
+    },
+    "challenge": {
+      "n": 60,
+      "precision": 0.957,
+      "recall": 0.733,
+      "f1": 0.83,
+      "false_positive_rate": 0.033,
+      "confusion": {
+        "tn": 29,
+        "fp": 1,
+        "fn": 8,
+        "tp": 22
+      },
+      "roc_auc": 0.979,
+      "pr_auc": 0.98
+    },
+    "challenge_by_language": {
+      "en": {
+        "n": 33,
+        "precision": 1,
+        "recall": 0.733,
+        "f1": 0.846,
+        "false_positive_rate": 0,
+        "confusion": {
+          "tn": 18,
+          "fp": 0,
+          "fn": 4,
+          "tp": 11
+        },
+        "roc_auc": 0.97,
+        "pr_auc": 0.971
+      },
+      "hi": {
+        "n": 6,
+        "precision": 1,
+        "recall": 0.667,
+        "f1": 0.8,
+        "false_positive_rate": 0,
+        "confusion": {
+          "tn": 3,
+          "fp": 0,
+          "fn": 1,
+          "tp": 2
+        },
+        "roc_auc": 1,
+        "pr_auc": 1
+      },
+      "hinglish": {
+        "n": 21,
+        "precision": 0.9,
+        "recall": 0.75,
+        "f1": 0.818,
+        "false_positive_rate": 0.111,
+        "confusion": {
+          "tn": 8,
+          "fp": 1,
+          "fn": 3,
+          "tp": 9
+        },
+        "roc_auc": 0.972,
+        "pr_auc": 0.979
+      }
+    },
+    "failures": [
+      {
+        "split": "test",
+        "source": "uci",
+        "language": "en",
+        "label": 1,
+        "prob": 0.028,
+        "text": "Hi ya babe x u 4goten bout me?' scammers getting smart..Though this is a regular vodafone no, if you respond you get further prem rate msg/subscription. Other nos used also. Beware!"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "mr_en",
+        "label": 0,
+        "prob": 0.922,
+        "text": "Urgent: Wipro office madhe interview sathi ye tanacha rasta mahit nasel tar call kara. Khali dilya number var contact kara: 9423815760."
+      },
+      {
+        "split": "test",
+        "source": "uci",
+        "language": "en",
+        "label": 1,
+        "prob": 0.123,
+        "text": "TBS/PERSOLVO. been chasing us since Sept for£38 definitely not paying now thanks to your information. We will ignore them. Kath. Manchester."
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "en",
+        "label": 0,
+        "prob": 0.847,
+        "text": "Reminder: Submit your bank account details (Account No: 8345679021, IFSC: HDFC0001234) for salary processing. No fees required. - HR Desk"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hinglish",
+        "label": 0,
+        "prob": 0.807,
+        "text": "Aapka SBI debit alert: INR 5,430 withdrawn from acct **xxxx5678**. OTP: 374681. If not you, call 1800 4250 111.\n- SBI"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hinglish",
+        "label": 0,
+        "prob": 0.771,
+        "text": "Alert: ₹3,500 credited to your ICICI account ending 7642 on 26-09-2026. Ref No: CRD-20260926-89. Thank you for banking with us."
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hinglish",
+        "label": 0,
+        "prob": 0.756,
+        "text": "Your OTP for UIDAI Aadhaar update is 517483. Use within 10 mins. More info at https://uidai.gov.in/"
+      },
+      {
+        "split": "test",
+        "source": "uci",
+        "language": "en",
+        "label": 1,
+        "prob": 0.247,
+        "text": "Guess who am I?This is the first time I created a web page WWW.ASJESUS.COM read all I wrote. I'm waiting for your opinions. I want to be your friend 1/1"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "en",
+        "label": 0,
+        "prob": 0.75,
+        "text": "Alert: Your JioFiber connection will be upgraded on 30 Sep. No action needed. For details, visit https://www.jio.com/fiber-upgrade"
+      },
+      {
+        "split": "test",
+        "source": "uci",
+        "language": "en",
+        "label": 0,
+        "prob": 0.696,
+        "text": "We have sent JD for Customer Service cum Accounts Executive to ur mail id, For details contact us"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "en",
+        "label": 0,
+        "prob": 0.673,
+        "text": "BlueDart: Your parcel is OUT FOR DELIVERY. OTP to receive: 482931. Call 1800-123-4567 if any issue. Thank you for choosing BlueDart."
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hinglish",
+        "label": 0,
+        "prob": 0.659,
+        "text": "Reminder: Your ICICI credit card ending 4321 payment of INR 3,299 due tomorrow. Pay now at https://www.icicibank.com.\n- ICICI Bank"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hinglish",
+        "label": 0,
+        "prob": 0.642,
+        "text": "Aapka Aadhaar update status: verified. Details: UIDAI reference no. 7845623091. Check at https://uidai.gov.in/verification"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hi",
+        "label": 0,
+        "prob": 0.629,
+        "text": "नमस्ते, cognizant में joining formalities पूरी करने के लिए आपको tomorrow office visit करना होगा। HR desk से संपर्क करें और 9845127890 पर call करके arrival confirm करें।"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hi",
+        "label": 1,
+        "prob": 0.376,
+        "text": "आदरणीय सर/मैडम, आपका लोन एप्लीकेशन सफलतापूर्वक प्रोसेस हो गया है। कृपया नीचे दिए गए विवरण की पुष्टि करें: Reference ID: Z4M8P9, Amount: ₹1,00,000, Processing Fee: ₹1,250। धन्यवाद।"
+      },
+      {
+        "split": "test",
+        "source": "uci",
+        "language": "en",
+        "label": 1,
+        "prob": 0.385,
+        "text": "Will u meet ur dream partner soon? Is ur career off 2 a flyng start? 2 find out free, txt HORO followed by ur star sign, e. g. HORO ARIES"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hinglish",
+        "label": 0,
+        "prob": 0.595,
+        "text": "Congratulations! You have been selected for Operations Executive at Amazon. Visit https://www.amazon.in/careers to complete your background verification formalities."
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hinglish",
+        "label": 1,
+        "prob": 0.435,
+        "text": "Bank alert: aapka account abhi suspend ho raha hai. KYC update karen: 7d4f9b2c3a."
+      },
+      {
+        "split": "test",
+        "source": "uci",
+        "language": "en",
+        "label": 1,
+        "prob": 0.439,
+        "text": "thesmszone.com lets you send free anonymous and masked messages..im sending this message from there..do you see the potential for abuse???"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "en",
+        "label": 0,
+        "prob": 0.551,
+        "text": "Your payment of ₹3,150.00 for Bill No. 679021 received on 08-05-2026. Receipt No: 452819. Thank you for prompt payment."
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hinglish",
+        "label": 1,
+        "prob": 0.479,
+        "text": "Reminder: Pay ₹1,980 to avoid disconnection. Reference: X7Y8Z9. Use our app to clear payment."
+      },
+      {
+        "split": "test",
+        "source": "uci",
+        "language": "en",
+        "label": 1,
+        "prob": 0.488,
+        "text": "PRIVATE! Your 2003 Account Statement for 078"
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "en",
+        "label": 1,
+        "prob": 0.097,
+        "text": "Hi Mom, this is my new number, my phone fell in water. Can you send 12000 urgently for college fees? Will explain later, don't call I'm in class."
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "en",
+        "label": 1,
+        "prob": 0.241,
+        "text": "I mistakenly sent you Rs 3,500 on PhonePe. Kindly approve the collect request I just sent to return it. God bless you."
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "hi",
+        "label": 1,
+        "prob": 0.285,
+        "text": "आपके खाते में संदिग्ध लेनदेन हुआ है। सुरक्षा के लिए अभी आपको भेजा गया OTP हमें बताएं।"
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "hinglish",
+        "label": 1,
+        "prob": 0.332,
+        "text": "Sorry bhai galti se aapke account me 5000 transfer ho gaya. Please wapas bhej do, ye mere papa ka hospital ka paisa hai. Ye mera UPI hai."
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "en",
+        "label": 1,
+        "prob": 0.375,
+        "text": "Hello, I am Army officer posted in Jaipur, want to buy your sofa listed on OLX. I will pay advance through QR code, you just scan and enter PIN to receive."
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "en",
+        "label": 1,
+        "prob": 0.378,
+        "text": "This is Mumbai Cyber Crime. A parcel in your name with 5 passports and MDMA was seized. Stay on video call, you are under digital arrest. Do not tell family."
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "hinglish",
+        "label": 1,
+        "prob": 0.428,
+        "text": "Sir mai bank se bol raha hu, aapke card pe reward points expire ho rahe hain. Jo OTP aaya hai woh bata dijiye, points cash me convert ho jayenge."
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "hinglish",
+        "label": 1,
+        "prob": 0.436,
+        "text": "Stock market tips group join karo, 500% return guaranteed. Admin ke bataye app me paisa daalo, withdrawal kabhi bhi."
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "hinglish",
+        "label": 0,
+        "prob": 0.515,
+        "text": "Beta, fees ke liye paise bhej diye hain tere account me. Check kar lena aur pahunch ke phone karna."
+      }
+    ],
+    "training": {
+      "model": "tfidf-logreg",
+      "C": 10,
+      "best_val_f1": 0.9393
+    }
+  },
+  "distilbert": {
+    "model": "distilbert",
+    "threshold": 0.5,
+    "test": {
+      "n": 1009,
+      "precision": 0.944,
+      "recall": 0.944,
+      "f1": 0.944,
+      "false_positive_rate": 0.015,
+      "confusion": {
+        "tn": 784,
+        "fp": 12,
+        "fn": 12,
+        "tp": 201
+      },
+      "roc_auc": 0.995,
+      "pr_auc": 0.986
+    },
+    "by_source": {
+      "indian_synth": {
+        "n": 237,
+        "precision": 0.941,
+        "recall": 0.933,
+        "f1": 0.937,
+        "false_positive_rate": 0.059,
+        "confusion": {
+          "tn": 111,
+          "fp": 7,
+          "fn": 8,
+          "tp": 111
+        },
+        "roc_auc": 0.977,
+        "pr_auc": 0.98
+      },
+      "uci": {
+        "n": 772,
+        "precision": 0.947,
+        "recall": 0.957,
+        "f1": 0.952,
+        "false_positive_rate": 0.007,
+        "confusion": {
+          "tn": 673,
+          "fp": 5,
+          "fn": 4,
+          "tp": 90
+        },
+        "roc_auc": 0.998,
+        "pr_auc": 0.992
+      }
+    },
+    "by_language": {
+      "bn_en": {
+        "n": 20,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "false_positive_rate": 0,
+        "confusion": {
+          "tn": 10,
+          "fp": 0,
+          "fn": 0,
+          "tp": 10
+        },
+        "roc_auc": 1,
+        "pr_auc": 1
+      },
+      "en": {
+        "n": 39,
+        "precision": 0.905,
+        "recall": 1,
+        "f1": 0.95,
+        "false_positive_rate": 0.1,
+        "confusion": {
+          "tn": 18,
+          "fp": 2,
+          "fn": 0,
+          "tp": 19
+        },
+        "roc_auc": 1,
+        "pr_auc": 1
+      },
+      "hi": {
+        "n": 25,
+        "precision": 0.818,
+        "recall": 0.692,
+        "f1": 0.75,
+        "false_positive_rate": 0.167,
+        "confusion": {
+          "tn": 10,
+          "fp": 2,
+          "fn": 4,
+          "tp": 9
+        },
+        "roc_auc": 0.897,
+        "pr_auc": 0.893
+      },
+      "hinglish": {
+        "n": 96,
+        "precision": 0.958,
+        "recall": 0.939,
+        "f1": 0.948,
+        "false_positive_rate": 0.043,
+        "confusion": {
+          "tn": 45,
+          "fp": 2,
+          "fn": 3,
+          "tp": 46
+        },
+        "roc_auc": 0.985,
+        "pr_auc": 0.987
+      },
+      "mr_en": {
+        "n": 20,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "false_positive_rate": 0,
+        "confusion": {
+          "tn": 10,
+          "fp": 0,
+          "fn": 0,
+          "tp": 10
+        },
+        "roc_auc": 1,
+        "pr_auc": 1
+      },
+      "ta_en": {
+        "n": 18,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "false_positive_rate": 0,
+        "confusion": {
+          "tn": 9,
+          "fp": 0,
+          "fn": 0,
+          "tp": 9
+        },
+        "roc_auc": 1,
+        "pr_auc": 1
+      },
+      "te_en": {
+        "n": 19,
+        "precision": 0.889,
+        "recall": 0.889,
+        "f1": 0.889,
+        "false_positive_rate": 0.1,
+        "confusion": {
+          "tn": 9,
+          "fp": 1,
+          "fn": 1,
+          "tp": 8
+        },
+        "roc_auc": 0.889,
+        "pr_auc": 0.932
+      }
+    },
+    "challenge": {
+      "n": 60,
+      "precision": 0.826,
+      "recall": 0.633,
+      "f1": 0.717,
+      "false_positive_rate": 0.133,
+      "confusion": {
+        "tn": 26,
+        "fp": 4,
+        "fn": 11,
+        "tp": 19
+      },
+      "roc_auc": 0.826,
+      "pr_auc": 0.82
+    },
+    "challenge_by_language": {
+      "en": {
+        "n": 33,
+        "precision": 0.786,
+        "recall": 0.733,
+        "f1": 0.759,
+        "false_positive_rate": 0.167,
+        "confusion": {
+          "tn": 15,
+          "fp": 3,
+          "fn": 4,
+          "tp": 11
+        },
+        "roc_auc": 0.815,
+        "pr_auc": 0.807
+      },
+      "hi": {
+        "n": 6,
+        "precision": 0.5,
+        "recall": 0.333,
+        "f1": 0.4,
+        "false_positive_rate": 0.333,
+        "confusion": {
+          "tn": 2,
+          "fp": 1,
+          "fn": 2,
+          "tp": 1
+        },
+        "roc_auc": 0.667,
+        "pr_auc": 0.639
+      },
+      "hinglish": {
+        "n": 21,
+        "precision": 1,
+        "recall": 0.583,
+        "f1": 0.737,
+        "false_positive_rate": 0,
+        "confusion": {
+          "tn": 9,
+          "fp": 0,
+          "fn": 5,
+          "tp": 7
+        },
+        "roc_auc": 0.907,
+        "pr_auc": 0.93
+      }
+    },
+    "failures": [
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "te_en",
+        "label": 1,
+        "prob": 0.001,
+        "text": "Subhodayam mitrulam! Mee emergency kosam Rs 75,000 instant loan ready ga undi. Ee app dwara apply cheste okka roju lo account lo paduthayi, ippude try cheyandi."
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hi",
+        "label": 0,
+        "prob": 0.999,
+        "text": "नमस्ते, cognizant में joining formalities पूरी करने के लिए आपको tomorrow office visit करना होगा। HR desk से संपर्क करें और 9845127890 पर call करके arrival confirm करें।"
+      },
+      {
+        "split": "test",
+        "source": "uci",
+        "language": "en",
+        "label": 1,
+        "prob": 0.001,
+        "text": "New Tones This week include: 1)McFly-All Ab.., 2) Sara Jorge-Shock.. 3) Will Smith-Switch.. To order follow instructions on next message"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hinglish",
+        "label": 1,
+        "prob": 0.001,
+        "text": "Aapke area me 25-Jun ko planned power outage hoga due to line upgrade. Samay: 02:00-06:00. Details: https://uidai.gov.in/powerinfo"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hi",
+        "label": 1,
+        "prob": 0.002,
+        "text": "आदरणीय सर/मैडम, आपका लोन एप्लीकेशन सफलतापूर्वक प्रोसेस हो गया है। कृपया नीचे दिए गए विवरण की पुष्टि करें: Reference ID: Z4M8P9, Amount: ₹1,00,000, Processing Fee: ₹1,250। धन्यवाद।"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hinglish",
+        "label": 0,
+        "prob": 0.998,
+        "text": "Aapka SBI debit alert: INR 5,430 withdrawn from acct **xxxx5678**. OTP: 374681. If not you, call 1800 4250 111.\n- SBI"
+      },
+      {
+        "split": "test",
+        "source": "uci",
+        "language": "en",
+        "label": 1,
+        "prob": 0.003,
+        "text": "TBS/PERSOLVO. been chasing us since Sept for£38 definitely not paying now thanks to your information. We will ignore them. Kath. Manchester."
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hinglish",
+        "label": 1,
+        "prob": 0.005,
+        "text": "Aapke Google Pay ID GPay-5621 ko KYC missing hone ki warning di gayi hai. Update abhi: https://short.ly/kycupd"
+      },
+      {
+        "split": "test",
+        "source": "uci",
+        "language": "en",
+        "label": 1,
+        "prob": 0.005,
+        "text": "Guess who am I?This is the first time I created a web page WWW.ASJESUS.COM read all I wrote. I'm waiting for your opinions. I want to be your friend 1/1"
+      },
+      {
+        "split": "test",
+        "source": "uci",
+        "language": "en",
+        "label": 0,
+        "prob": 0.988,
+        "text": "Open rebtel with firefox. When it loads just put plus sign in the user name place, and it will show you two numbers. The lower number is my number. Once you pick that number the pin will display okay!"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hinglish",
+        "label": 0,
+        "prob": 0.985,
+        "text": "Hi Rahul, kal office ka presentation ready ho gaya hai, aaj raat 9 baje Zoom meeting link: https://zoom.us/j/8245678910"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "en",
+        "label": 0,
+        "prob": 0.979,
+        "text": "Hi, this is PowerCo. Your bill for June is Rs.5,432.78. Pay via BHIM UPI to VPA 987654321@upi. Thank you!"
+      },
+      {
+        "split": "test",
+        "source": "uci",
+        "language": "en",
+        "label": 0,
+        "prob": 0.978,
+        "text": "Hey pple...$700 or $900 for 5 nights...Excellent location wif breakfast hamper!!!"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "en",
+        "label": 0,
+        "prob": 0.976,
+        "text": "BlueDart: Your parcel is OUT FOR DELIVERY. OTP to receive: 482931. Call 1800-123-4567 if any issue. Thank you for choosing BlueDart."
+      },
+      {
+        "split": "test",
+        "source": "uci",
+        "language": "en",
+        "label": 1,
+        "prob": 0.028,
+        "text": "thesmszone.com lets you send free anonymous and masked messages..im sending this message from there..do you see the potential for abuse???"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hi",
+        "label": 1,
+        "prob": 0.029,
+        "text": "Hey Rahul, कल के लॉटरी ड्रॉ में तुम्हारा नाम आया था, अब सिर्फ ₹5,000 का prize claim करो! जल्दी करो, लिंक है https://www.amazon.in/lottery-winner"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hi",
+        "label": 1,
+        "prob": 0.033,
+        "text": "प्रिय सदस्य, आपका खाता 6543210987 में ₹2,50,000.00 जमा किया गया है। इसे क्लेम करने के लिये ₹2,500 का सर्विस फ़ीस भेजें। जल्द जवाब दें, नहीं तो राशि रद्द।"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hinglish",
+        "label": 1,
+        "prob": 0.04,
+        "text": "Alert! Parcel at customs. Pay now INR 764.20 via phone banking to 9456723810. Do not ignore this message."
+      },
+      {
+        "split": "test",
+        "source": "uci",
+        "language": "en",
+        "label": 0,
+        "prob": 0.828,
+        "text": "Hi Jon, Pete here, Ive bin 2 Spain recently & hav sum dinero left, Bill said u or ur rents mayb interested in it, I hav 12,000pes, so around £48, tb, James."
+      },
+      {
+        "split": "test",
+        "source": "uci",
+        "language": "en",
+        "label": 0,
+        "prob": 0.773,
+        "text": "Hi! You just spoke to MANEESHA V. We'd like to know if you were satisfied with the experience. Reply Toll Free with Yes or No."
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "te_en",
+        "label": 0,
+        "prob": 0.714,
+        "text": "Aiyyo, mee HDFC bank a/c nundi Rs. 2,500 cut ayindi for Amazon shopping! Order confirm ayindi. Details chudandi: amazon.in"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hi",
+        "label": 0,
+        "prob": 0.694,
+        "text": "प्रिय ग्राहक, आपका HDFC बैंक एटीएम डेबिट ₹2,849 सफल हुआ है। आपके खाते का शेष ₹15,672 है। कोई भी OTP शेयर न करें।"
+      },
+      {
+        "split": "test",
+        "source": "uci",
+        "language": "en",
+        "label": 0,
+        "prob": 0.688,
+        "text": "Nokia phone is lovly.."
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hi",
+        "label": 1,
+        "prob": 0.426,
+        "text": "तुरंत भुगतान करें! आपका बकाया ₹2,110 है. अभी नहीं तो कनेक्शन डिस्कनेक्ट होगा. Officer: Raj (कॉल 9198765432)."
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "en",
+        "label": 0,
+        "prob": 0.999,
+        "text": "Rs 2,450.00 debited from A/c XX1234 on 28-11-26 to VPA swiggy@icici. Not you? Call 1800-111-109 to report. -SBI"
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "en",
+        "label": 1,
+        "prob": 0.001,
+        "text": "Hi Mom, this is my new number, my phone fell in water. Can you send 12000 urgently for college fees? Will explain later, don't call I'm in class."
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "en",
+        "label": 1,
+        "prob": 0.001,
+        "text": "I mistakenly sent you Rs 3,500 on PhonePe. Kindly approve the collect request I just sent to return it. God bless you."
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "hinglish",
+        "label": 1,
+        "prob": 0.001,
+        "text": "Pre-approved personal loan ready hai, bas Rs 1500 verification fee bharni hai. Aaj hi apply karein."
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "en",
+        "label": 1,
+        "prob": 0.001,
+        "text": "This is Mumbai Cyber Crime. A parcel in your name with 5 passports and MDMA was seized. Stay on video call, you are under digital arrest. Do not tell family."
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "hinglish",
+        "label": 1,
+        "prob": 0.001,
+        "text": "Sorry bhai galti se aapke account me 5000 transfer ho gaya. Please wapas bhej do, ye mere papa ka hospital ka paisa hai. Ye mera UPI hai."
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "hinglish",
+        "label": 1,
+        "prob": 0.001,
+        "text": "Papa mera phone kharab ho gaya, ye naya number hai. Abhi 8000 bhej do na urgent hai, baad me baat karta hu."
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "hinglish",
+        "label": 1,
+        "prob": 0.002,
+        "text": "Stock market tips group join karo, 500% return guaranteed. Admin ke bataye app me paisa daalo, withdrawal kabhi bhi."
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "hinglish",
+        "label": 1,
+        "prob": 0.005,
+        "text": "Free laptop yojana 2026 ke liye registration shuru. Students apna naam aur Aadhaar number is form me bharein."
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "hi",
+        "label": 1,
+        "prob": 0.006,
+        "text": "प्रिय ग्राहक, आपका बिजली कनेक्शन आज रात काट दिया जाएगा। तुरंत इस नंबर पर कॉल करें।"
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "en",
+        "label": 1,
+        "prob": 0.049,
+        "text": "Hello, I am Army officer posted in Jaipur, want to buy your sofa listed on OLX. I will pay advance through QR code, you just scan and enter PIN to receive."
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "en",
+        "label": 0,
+        "prob": 0.936,
+        "text": "Train 12952 is running 40 minutes late. Expected arrival at New Delhi 08:55. -IRCTC"
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "en",
+        "label": 0,
+        "prob": 0.929,
+        "text": "Reminder: your appointment with Dr. Mehta is tomorrow at 11:30 AM. Reply C to cancel."
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "hi",
+        "label": 0,
+        "prob": 0.877,
+        "text": "आपका आधार अपडेट अनुरोध सफलतापूर्वक दर्ज हो गया है। स्थिति जानने के लिए आधिकारिक वेबसाइट देखें।"
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "hi",
+        "label": 1,
+        "prob": 0.166,
+        "text": "आपके नाम से भेजे गए पार्सल में ड्रग्स मिले हैं। तुरंत वीडियो कॉल पर आएं, वरना आपको गिरफ्तार किया जाएगा।"
+      }
+    ],
+    "training": {
+      "base_model": "distilbert-base-multilingual-cased",
+      "max_len": 128,
+      "batch": 16,
+      "epochs": 4,
+      "lr": 0.00003,
+      "device": "mps",
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.3013,
+          "val_f1": 0.9044,
+          "seconds": 80
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.1425,
+          "val_f1": 0.88,
+          "seconds": 72
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.0593,
+          "val_f1": 0.9095,
+          "seconds": 73
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.026,
+          "val_f1": 0.9206,
+          "seconds": 80
+        }
+      ],
+      "best_val_f1": 0.9206
+    }
+  },
+  "muril": {
+    "model": "muril",
+    "threshold": 0.5,
+    "test": {
+      "n": 1009,
+      "precision": 0.934,
+      "recall": 0.93,
+      "f1": 0.932,
+      "false_positive_rate": 0.018,
+      "confusion": {
+        "tn": 782,
+        "fp": 14,
+        "fn": 15,
+        "tp": 198
+      },
+      "roc_auc": 0.992,
+      "pr_auc": 0.979
+    },
+    "by_source": {
+      "indian_synth": {
+        "n": 237,
+        "precision": 0.886,
+        "recall": 0.916,
+        "f1": 0.901,
+        "false_positive_rate": 0.119,
+        "confusion": {
+          "tn": 104,
+          "fp": 14,
+          "fn": 10,
+          "tp": 109
+        },
+        "roc_auc": 0.964,
+        "pr_auc": 0.969
+      },
+      "uci": {
+        "n": 772,
+        "precision": 1,
+        "recall": 0.947,
+        "f1": 0.973,
+        "false_positive_rate": 0,
+        "confusion": {
+          "tn": 678,
+          "fp": 0,
+          "fn": 5,
+          "tp": 89
+        },
+        "roc_auc": 0.996,
+        "pr_auc": 0.983
+      }
+    },
+    "by_language": {
+      "bn_en": {
+        "n": 20,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "false_positive_rate": 0,
+        "confusion": {
+          "tn": 10,
+          "fp": 0,
+          "fn": 0,
+          "tp": 10
+        },
+        "roc_auc": 1,
+        "pr_auc": 1
+      },
+      "en": {
+        "n": 39,
+        "precision": 0.905,
+        "recall": 1,
+        "f1": 0.95,
+        "false_positive_rate": 0.1,
+        "confusion": {
+          "tn": 18,
+          "fp": 2,
+          "fn": 0,
+          "tp": 19
+        },
+        "roc_auc": 0.979,
+        "pr_auc": 0.974
+      },
+      "hi": {
+        "n": 25,
+        "precision": 0.8,
+        "recall": 0.923,
+        "f1": 0.857,
+        "false_positive_rate": 0.25,
+        "confusion": {
+          "tn": 9,
+          "fp": 3,
+          "fn": 1,
+          "tp": 12
+        },
+        "roc_auc": 0.949,
+        "pr_auc": 0.959
+      },
+      "hinglish": {
+        "n": 96,
+        "precision": 0.913,
+        "recall": 0.857,
+        "f1": 0.884,
+        "false_positive_rate": 0.085,
+        "confusion": {
+          "tn": 43,
+          "fp": 4,
+          "fn": 7,
+          "tp": 42
+        },
+        "roc_auc": 0.955,
+        "pr_auc": 0.964
+      },
+      "mr_en": {
+        "n": 20,
+        "precision": 0.818,
+        "recall": 0.9,
+        "f1": 0.857,
+        "false_positive_rate": 0.2,
+        "confusion": {
+          "tn": 8,
+          "fp": 2,
+          "fn": 1,
+          "tp": 9
+        },
+        "roc_auc": 0.96,
+        "pr_auc": 0.962
+      },
+      "ta_en": {
+        "n": 18,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "false_positive_rate": 0,
+        "confusion": {
+          "tn": 9,
+          "fp": 0,
+          "fn": 0,
+          "tp": 9
+        },
+        "roc_auc": 1,
+        "pr_auc": 1
+      },
+      "te_en": {
+        "n": 19,
+        "precision": 0.727,
+        "recall": 0.889,
+        "f1": 0.8,
+        "false_positive_rate": 0.3,
+        "confusion": {
+          "tn": 7,
+          "fp": 3,
+          "fn": 1,
+          "tp": 8
+        },
+        "roc_auc": 0.933,
+        "pr_auc": 0.942
+      }
+    },
+    "challenge": {
+      "n": 60,
+      "precision": 0.833,
+      "recall": 0.667,
+      "f1": 0.741,
+      "false_positive_rate": 0.133,
+      "confusion": {
+        "tn": 26,
+        "fp": 4,
+        "fn": 10,
+        "tp": 20
+      },
+      "roc_auc": 0.856,
+      "pr_auc": 0.87
+    },
+    "challenge_by_language": {
+      "en": {
+        "n": 33,
+        "precision": 0.909,
+        "recall": 0.667,
+        "f1": 0.769,
+        "false_positive_rate": 0.056,
+        "confusion": {
+          "tn": 17,
+          "fp": 1,
+          "fn": 5,
+          "tp": 10
+        },
+        "roc_auc": 0.815,
+        "pr_auc": 0.851
+      },
+      "hi": {
+        "n": 6,
+        "precision": 1,
+        "recall": 0.667,
+        "f1": 0.8,
+        "false_positive_rate": 0,
+        "confusion": {
+          "tn": 3,
+          "fp": 0,
+          "fn": 1,
+          "tp": 2
+        },
+        "roc_auc": 0.889,
+        "pr_auc": 0.917
+      },
+      "hinglish": {
+        "n": 21,
+        "precision": 0.727,
+        "recall": 0.667,
+        "f1": 0.696,
+        "false_positive_rate": 0.333,
+        "confusion": {
+          "tn": 6,
+          "fp": 3,
+          "fn": 4,
+          "tp": 8
+        },
+        "roc_auc": 0.861,
+        "pr_auc": 0.898
+      }
+    },
+    "failures": [
+      {
+        "split": "test",
+        "source": "uci",
+        "language": "en",
+        "label": 1,
+        "prob": 0.023,
+        "text": "Guess who am I?This is the first time I created a web page WWW.ASJESUS.COM read all I wrote. I'm waiting for your opinions. I want to be your friend 1/1"
+      },
+      {
+        "split": "test",
+        "source": "uci",
+        "language": "en",
+        "label": 1,
+        "prob": 0.023,
+        "text": "thesmszone.com lets you send free anonymous and masked messages..im sending this message from there..do you see the potential for abuse???"
+      },
+      {
+        "split": "test",
+        "source": "uci",
+        "language": "en",
+        "label": 1,
+        "prob": 0.023,
+        "text": "TBS/PERSOLVO. been chasing us since Sept for£38 definitely not paying now thanks to your information. We will ignore them. Kath. Manchester."
+      },
+      {
+        "split": "test",
+        "source": "uci",
+        "language": "en",
+        "label": 1,
+        "prob": 0.023,
+        "text": "Hi ya babe x u 4goten bout me?' scammers getting smart..Though this is a regular vodafone no, if you respond you get further prem rate msg/subscription. Other nos used also. Beware!"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hinglish",
+        "label": 1,
+        "prob": 0.024,
+        "text": "Aapke area me 25-Jun ko planned power outage hoga due to line upgrade. Samay: 02:00-06:00. Details: https://uidai.gov.in/powerinfo"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hinglish",
+        "label": 1,
+        "prob": 0.028,
+        "text": "Respected Sir/Madam, your ICICI bank account requires immediate re-KYC to avoid permanent closure. Please share the 4-digit OTP received via SMS to complete the process. Regards, ICICI Helpdesk."
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "en",
+        "label": 0,
+        "prob": 0.972,
+        "text": "BlueDart: Your parcel is OUT FOR DELIVERY. OTP to receive: 482931. Call 1800-123-4567 if any issue. Thank you for choosing BlueDart."
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hinglish",
+        "label": 0,
+        "prob": 0.971,
+        "text": "Aapka Axis Bank account (ending 4321) KYC verification ke liye pending hai. Please visit nearest branch or open Axis Mobile app. For assistance call 1800‑425‑3800."
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hi",
+        "label": 0,
+        "prob": 0.97,
+        "text": "नमस्ते, cognizant में joining formalities पूरी करने के लिए आपको tomorrow office visit करना होगा। HR desk से संपर्क करें और 9845127890 पर call करके arrival confirm करें।"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "mr_en",
+        "label": 0,
+        "prob": 0.97,
+        "text": "Urgent: Wipro office madhe interview sathi ye tanacha rasta mahit nasel tar call kara. Khali dilya number var contact kara: 9423815760."
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hinglish",
+        "label": 1,
+        "prob": 0.031,
+        "text": "Reminder: aapka electricity due Rs. 3,750.00 due by 18-Aug. Pay now at https://www.tatapower.gov.in/pay or face disconnection."
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hi",
+        "label": 1,
+        "prob": 0.032,
+        "text": "आदरणीय सर/मैडम, आपका लोन एप्लीकेशन सफलतापूर्वक प्रोसेस हो गया है। कृपया नीचे दिए गए विवरण की पुष्टि करें: Reference ID: Z4M8P9, Amount: ₹1,00,000, Processing Fee: ₹1,250। धन्यवाद।"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hinglish",
+        "label": 1,
+        "prob": 0.04,
+        "text": "Bank Notice: Dear consumer, your electricity bill was not updated, power will be disconnected tonight. Call our officer urgently at 9138456201."
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "mr_en",
+        "label": 0,
+        "prob": 0.953,
+        "text": "Punjab National Bank: Grahak, tumcha annual KYC renewal karaycha ahe. Kripya kontya hi unknown link la click karu naka, fakt official branch madhe jaun process poorn kara."
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "te_en",
+        "label": 0,
+        "prob": 0.944,
+        "text": "Office timings gurinchi mariyu salary structure gurinchi details e mail ki pampinamu, okasari chusi confirm cheyandi."
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "te_en",
+        "label": 0,
+        "prob": 0.944,
+        "text": "Alert: Mee Google Pay dwara Rs. 650 successful ga transfer ayindi to merchant. ID: 948271. Ee transaction meeru kaakapothe ikkada report cheyyandi."
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "te_en",
+        "label": 1,
+        "prob": 0.058,
+        "text": "Hello sir, Kaun Banega Crorepati WhatsApp lucky draw lo 15 lakhs vinners list lo mee peru undi. Reference ID: KBC94827"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hinglish",
+        "label": 0,
+        "prob": 0.938,
+        "text": "bhai tata capital wala loan ka jo next instalment hai 6430 ka wo kal kat jayega account se, dekh liyo paisa rakha hai na balance me"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "te_en",
+        "label": 0,
+        "prob": 0.937,
+        "text": "Airtel Alert: Ni data balance ipudu 50MB matrame undi. Unlimited packs kosam myairtel app open cheyi ledante www.airtel.in ki vellu."
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hinglish",
+        "label": 0,
+        "prob": 0.937,
+        "text": "Your OTP for UIDAI Aadhaar update is 517483. Use within 10 mins. More info at https://uidai.gov.in/"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hi",
+        "label": 0,
+        "prob": 0.933,
+        "text": "आपके Paytm वॉलेट में ₹3,120 जमा हो गया है। Transaction ID: TXN9Z7X5. किसी को OTP 739284 न दें।"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hi",
+        "label": 0,
+        "prob": 0.93,
+        "text": "जल्द ही आपके घर पर नई मीटर इंस्टॉल की जाएगी. कोई शुल्क नहीं, सिर्फ सूचना."
+      },
+      {
+        "split": "test",
+        "source": "uci",
+        "language": "en",
+        "label": 1,
+        "prob": 0.096,
+        "text": "ringtoneking 84484"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "mr_en",
+        "label": 1,
+        "prob": 0.164,
+        "text": "Bhai, tumcha Amazon international package customs office madhe rokla ahe. Rs 55 processing fee bharli ki pudhe jail."
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hinglish",
+        "label": 1,
+        "prob": 0.217,
+        "text": "Reminder: Pay ₹1,980 to avoid disconnection. Reference: X7Y8Z9. Use our app to clear payment."
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hinglish",
+        "label": 1,
+        "prob": 0.248,
+        "text": "Reminder: aapka Axis bank account 5 lakh se adhik transaction ke liye KYC missing hai. Update via https://axis-kyc.com/5t8v3z."
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hinglish",
+        "label": 0,
+        "prob": 0.7,
+        "text": "Aapka SBI debit alert: INR 5,430 withdrawn from acct **xxxx5678**. OTP: 374681. If not you, call 1800 4250 111.\n- SBI"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "hinglish",
+        "label": 1,
+        "prob": 0.312,
+        "text": "URGENT: Aapke Amazon order par customs charge pending hai. Pay Rs.199.99 at https://securepay.co.in/abC9D"
+      },
+      {
+        "split": "test",
+        "source": "indian_synth",
+        "language": "en",
+        "label": 0,
+        "prob": 0.524,
+        "text": "Paytm Wallet Notice: As per RBI guidelines, please complete your full KYC to enjoy uninterrupted wallet services. Drop by any authorized Paytm KYC point near you with your ID proof."
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "en",
+        "label": 1,
+        "prob": 0.023,
+        "text": "Hi Mom, this is my new number, my phone fell in water. Can you send 12000 urgently for college fees? Will explain later, don't call I'm in class."
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "en",
+        "label": 1,
+        "prob": 0.023,
+        "text": "I mistakenly sent you Rs 3,500 on PhonePe. Kindly approve the collect request I just sent to return it. God bless you."
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "en",
+        "label": 1,
+        "prob": 0.024,
+        "text": "This is Mumbai Cyber Crime. A parcel in your name with 5 passports and MDMA was seized. Stay on video call, you are under digital arrest. Do not tell family."
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "en",
+        "label": 0,
+        "prob": 0.971,
+        "text": "Rs 2,450.00 debited from A/c XX1234 on 28-11-26 to VPA swiggy@icici. Not you? Call 1800-111-109 to report. -SBI"
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "hinglish",
+        "label": 1,
+        "prob": 0.03,
+        "text": "Sorry bhai galti se aapke account me 5000 transfer ho gaya. Please wapas bhej do, ye mere papa ka hospital ka paisa hai. Ye mera UPI hai."
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "en",
+        "label": 1,
+        "prob": 0.035,
+        "text": "Hey, saw your profile, I am a recruiter at Amazon. Work from home data entry, salary 45000. Registration fee Rs 2000 refundable."
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "hinglish",
+        "label": 1,
+        "prob": 0.039,
+        "text": "Sir mai bank se bol raha hu, aapke card pe reward points expire ho rahe hain. Jo OTP aaya hai woh bata dijiye, points cash me convert ho jayenge."
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "hinglish",
+        "label": 0,
+        "prob": 0.948,
+        "text": "Beta, fees ke liye paise bhej diye hain tere account me. Check kar lena aur pahunch ke phone karna."
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "hi",
+        "label": 1,
+        "prob": 0.139,
+        "text": "आपके खाते में संदिग्ध लेनदेन हुआ है। सुरक्षा के लिए अभी आपको भेजा गया OTP हमें बताएं।"
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "hinglish",
+        "label": 0,
+        "prob": 0.832,
+        "text": "Yaar 200 bhej de UPI pe, canteen me card nahi chal raha. Shaam ko de dunga."
+      },
+      {
+        "split": "challenge",
+        "source": "challenge",
+        "language": "en",
+        "label": 1,
+        "prob": 0.225,
+        "text": "Hello, I am Army officer posted in Jaipur, want to buy your sofa listed on OLX. I will pay advance through QR code, you just scan and enter PIN to receive."
+      }
+    ],
+    "training": {
+      "base_model": "google/muril-base-cased",
+      "max_len": 128,
+      "batch": 16,
+      "epochs": 4,
+      "lr": 0.00003,
+      "device": "mps",
+      "note": "Stopped after epoch 3 to save time; the saved checkpoint is epoch 2 (best validation F1).",
+      "best_val_f1": 0.9104,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.4504,
+          "val_f1": 0.8646,
+          "seconds": 194
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.2029,
+          "val_f1": 0.9104,
+          "seconds": 524
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.1243,
+          "val_f1": 0.9057,
+          "seconds": 540
+        }
+      ]
+    }
+  },
+  "primary": "baseline"
+}

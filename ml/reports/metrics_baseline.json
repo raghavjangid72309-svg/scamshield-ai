@@ -1,0 +1,220 @@
+{
+  "model": "baseline",
+  "threshold": 0.5,
+  "test": {
+    "n": 1009,
+    "precision": 0.94,
+    "recall": 0.958,
+    "f1": 0.949,
+    "false_positive_rate": 0.016,
+    "confusion": {
+      "tn": 783,
+      "fp": 13,
+      "fn": 9,
+      "tp": 204
+    },
+    "roc_auc": 0.997,
+    "pr_auc": 0.992
+  },
+  "by_source": {
+    "indian_synth": {
+      "n": 237,
+      "precision": 0.906,
+      "recall": 0.975,
+      "f1": 0.939,
+      "false_positive_rate": 0.102,
+      "confusion": {
+        "tn": 106,
+        "fp": 12,
+        "fn": 3,
+        "tp": 116
+      },
+      "roc_auc": 0.992,
+      "pr_auc": 0.992
+    },
+    "uci": {
+      "n": 772,
+      "precision": 0.989,
+      "recall": 0.936,
+      "f1": 0.962,
+      "false_positive_rate": 0.001,
+      "confusion": {
+        "tn": 677,
+        "fp": 1,
+        "fn": 6,
+        "tp": 88
+      },
+      "roc_auc": 0.998,
+      "pr_auc": 0.993
+    }
+  },
+  "by_language": {
+    "bn_en": {
+      "n": 20,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive_rate": 0.0,
+      "confusion": {
+        "tn": 10,
+        "fp": 0,
+        "fn": 0,
+        "tp": 10
+      },
+      "roc_auc": 1.0,
+      "pr_auc": 1.0
+    },
+    "en": {
+      "n": 39,
+      "precision": 0.826,
+      "recall": 1.0,
+      "f1": 0.905,
+      "false_positive_rate": 0.2,
+      "confusion": {
+        "tn": 16,
+        "fp": 4,
+        "fn": 0,
+        "tp": 19
+      },
+      "roc_auc": 0.992,
+      "pr_auc": 0.993
+    },
+    "hi": {
+      "n": 25,
+      "precision": 0.923,
+      "recall": 0.923,
+      "f1": 0.923,
+      "false_positive_rate": 0.083,
+      "confusion": {
+        "tn": 11,
+        "fp": 1,
+        "fn": 1,
+        "tp": 12
+      },
+      "roc_auc": 0.974,
+      "pr_auc": 0.982
+    },
+    "hinglish": {
+      "n": 96,
+      "precision": 0.887,
+      "recall": 0.959,
+      "f1": 0.922,
+      "false_positive_rate": 0.128,
+      "confusion": {
+        "tn": 41,
+        "fp": 6,
+        "fn": 2,
+        "tp": 47
+      },
+      "roc_auc": 0.989,
+      "pr_auc": 0.99
+    },
+    "mr_en": {
+      "n": 20,
+      "precision": 0.909,
+      "recall": 1.0,
+      "f1": 0.952,
+      "false_positive_rate": 0.1,
+      "confusion": {
+        "tn": 9,
+        "fp": 1,
+        "fn": 0,
+        "tp": 10
+      },
+      "roc_auc": 0.98,
+      "pr_auc": 0.981
+    },
+    "ta_en": {
+      "n": 18,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive_rate": 0.0,
+      "confusion": {
+        "tn": 9,
+        "fp": 0,
+        "fn": 0,
+        "tp": 9
+      },
+      "roc_auc": 1.0,
+      "pr_auc": 1.0
+    },
+    "te_en": {
+      "n": 19,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive_rate": 0.0,
+      "confusion": {
+        "tn": 10,
+        "fp": 0,
+        "fn": 0,
+        "tp": 9
+      },
+      "roc_auc": 1.0,
+      "pr_auc": 1.0
+    }
+  },
+  "challenge": {
+    "n": 60,
+    "precision": 0.957,
+    "recall": 0.733,
+    "f1": 0.83,
+    "false_positive_rate": 0.033,
+    "confusion": {
+      "tn": 29,
+      "fp": 1,
+      "fn": 8,
+      "tp": 22
+    },
+    "roc_auc": 0.979,
+    "pr_auc": 0.98
+  },
+  "challenge_by_language": {
+    "en": {
+      "n": 33,
+      "precision": 1.0,
+      "recall": 0.733,
+      "f1": 0.846,
+      "false_positive_rate": 0.0,
+      "confusion": {
+        "tn": 18,
+        "fp": 0,
+        "fn": 4,
+        "tp": 11
+      },
+      "roc_auc": 0.97,
+      "pr_auc": 0.971
+    },
+    "hi": {
+      "n": 6,
+      "precision": 1.0,
+      "recall": 0.667,
+      "f1": 0.8,
+      "false_positive_rate": 0.0,
+      "confusion": {
+        "tn": 3,
+        "fp": 0,
+        "fn": 1,
+        "tp": 2
+      },
+      "roc_auc": 1.0,
+      "pr_auc": 1.0
+    },
+    "hinglish": {
+      "n": 21,
+      "precision": 0.9,
+      "recall": 0.75,
+      "f1": 0.818,
+      "false_positive_rate": 0.111,
+      "confusion": {
+        "tn": 8,
+        "fp": 1,
+        "fn": 3,
+        "tp": 9
+      },
+      "roc_auc": 0.972,
+      "pr_auc": 0.979
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "base_model": "google/muril-base-cased",
+  "max_len": 128, "batch": 16, "epochs": 4, "lr": 3e-05, "device": "mps",
+  "note": "Stopped after epoch 3 to save time; the saved checkpoint is epoch 2 (best validation F1).",
+  "best_val_f1": 0.9104,
+  "history": [
+    {"epoch": 1, "train_loss": 0.4504, "val_f1": 0.8646, "seconds": 194},
+    {"epoch": 2, "train_loss": 0.2029, "val_f1": 0.9104, "seconds": 524},
+    {"epoch": 3, "train_loss": 0.1243, "val_f1": 0.9057, "seconds": 540}
+  ]
+}

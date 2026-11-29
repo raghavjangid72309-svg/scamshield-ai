@@ -1,0 +1,35 @@
+{
+  "base_model": "distilbert-base-multilingual-cased",
+  "max_len": 128,
+  "batch": 16,
+  "epochs": 4,
+  "lr": 3e-05,
+  "device": "mps",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.3013,
+      "val_f1": 0.9044,
+      "seconds": 80
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1425,
+      "val_f1": 0.88,
+      "seconds": 72
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0593,
+      "val_f1": 0.9095,
+      "seconds": 73
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.026,
+      "val_f1": 0.9206,
+      "seconds": 80
+    }
+  ],
+  "best_val_f1": 0.9206
+}

@@ -1,0 +1,41 @@
+split,source,language,label,prob,text
+test,indian_synth,te_en,1,0.0006363513,"Subhodayam mitrulam! Mee emergency kosam Rs 75,000 instant loan ready ga undi. Ee app dwara apply cheste okka roju lo account lo paduthayi, ippude try cheyandi."
+test,indian_synth,hi,0,0.9991345,"नमस्ते, cognizant में joining formalities पूरी करने के लिए आपको tomorrow office visit करना होगा। HR desk से संपर्क करें और 9845127890 पर call करके arrival confirm करें।"
+test,uci,en,1,0.0010832307,"New Tones This week include: 1)McFly-All Ab.., 2) Sara Jorge-Shock.. 3) Will Smith-Switch.. To order follow instructions on next message"
+test,indian_synth,hinglish,1,0.0013920043,Aapke area me 25-Jun ko planned power outage hoga due to line upgrade. Samay: 02:00-06:00. Details: https://uidai.gov.in/powerinfo
+test,indian_synth,hi,1,0.0015698293,"आदरणीय सर/मैडम, आपका लोन एप्लीकेशन सफलतापूर्वक प्रोसेस हो गया है। कृपया नीचे दिए गए विवरण की पुष्टि करें: Reference ID: Z4M8P9, Amount: ₹1,00,000, Processing Fee: ₹1,250। धन्यवाद।"
+test,indian_synth,hinglish,0,0.99801373,"Aapka SBI debit alert: INR 5,430 withdrawn from acct **xxxx5678**. OTP: 374681. If not you, call 1800 4250 111.
+- SBI"
+test,uci,en,1,0.0027541446,TBS/PERSOLVO. been chasing us since Sept for£38 definitely not paying now thanks to your information. We will ignore them. Kath. Manchester.
+test,indian_synth,hinglish,1,0.0049191024,Aapke Google Pay ID GPay-5621 ko KYC missing hone ki warning di gayi hai. Update abhi: https://short.ly/kycupd
+test,uci,en,1,0.005034112,Guess who am I?This is the first time I created a web page WWW.ASJESUS.COM read all I wrote. I'm waiting for your opinions. I want to be your friend 1/1
+test,uci,en,0,0.98812044,"Open rebtel with firefox. When it loads just put plus sign in the user name place, and it will show you two numbers. The lower number is my number. Once you pick that number the pin will display okay!"
+test,indian_synth,hinglish,0,0.98477155,"Hi Rahul, kal office ka presentation ready ho gaya hai, aaj raat 9 baje Zoom meeting link: https://zoom.us/j/8245678910"
+test,indian_synth,en,0,0.97930706,"Hi, this is PowerCo. Your bill for June is Rs.5,432.78. Pay via BHIM UPI to VPA 987654321@upi. Thank you!"
+test,uci,en,0,0.977799,Hey pple...$700 or $900 for 5 nights...Excellent location wif breakfast hamper!!!
+test,indian_synth,en,0,0.9756507,BlueDart: Your parcel is OUT FOR DELIVERY. OTP to receive: 482931. Call 1800-123-4567 if any issue. Thank you for choosing BlueDart.
+test,uci,en,1,0.027639542,thesmszone.com lets you send free anonymous and masked messages..im sending this message from there..do you see the potential for abuse???
+test,indian_synth,hi,1,0.028957833,"Hey Rahul, कल के लॉटरी ड्रॉ में तुम्हारा नाम आया था, अब सिर्फ ₹5,000 का prize claim करो! जल्दी करो, लिंक है https://www.amazon.in/lottery-winner"
+test,indian_synth,hi,1,0.03345544,"प्रिय सदस्य, आपका खाता 6543210987 में ₹2,50,000.00 जमा किया गया है। इसे क्लेम करने के लिये ₹2,500 का सर्विस फ़ीस भेजें। जल्द जवाब दें, नहीं तो राशि रद्द।"
+test,indian_synth,hinglish,1,0.040242214,Alert! Parcel at customs. Pay now INR 764.20 via phone banking to 9456723810. Do not ignore this message.
+test,uci,en,0,0.8278204,"Hi Jon, Pete here, Ive bin 2 Spain recently & hav sum dinero left, Bill said u or ur rents mayb interested in it, I hav 12,000pes, so around £48, tb, James."
+test,uci,en,0,0.77261764,Hi! You just spoke to MANEESHA V. We'd like to know if you were satisfied with the experience. Reply Toll Free with Yes or No.
+test,indian_synth,te_en,0,0.713619,"Aiyyo, mee HDFC bank a/c nundi Rs. 2,500 cut ayindi for Amazon shopping! Order confirm ayindi. Details chudandi: amazon.in"
+test,indian_synth,hi,0,0.694379,"प्रिय ग्राहक, आपका HDFC बैंक एटीएम डेबिट ₹2,849 सफल हुआ है। आपके खाते का शेष ₹15,672 है। कोई भी OTP शेयर न करें।"
+test,uci,en,0,0.6876771,Nokia phone is lovly..
+test,indian_synth,hi,1,0.4259983,"तुरंत भुगतान करें! आपका बकाया ₹2,110 है. अभी नहीं तो कनेक्शन डिस्कनेक्ट होगा. Officer: Raj (कॉल 9198765432)."
+challenge,challenge,en,0,0.99924386,"Rs 2,450.00 debited from A/c XX1234 on 28-11-26 to VPA swiggy@icici. Not you? Call 1800-111-109 to report. -SBI"
+challenge,challenge,en,1,0.0007959648,"Hi Mom, this is my new number, my phone fell in water. Can you send 12000 urgently for college fees? Will explain later, don't call I'm in class."
+challenge,challenge,en,1,0.0008445298,"I mistakenly sent you Rs 3,500 on PhonePe. Kindly approve the collect request I just sent to return it. God bless you."
+challenge,challenge,hinglish,1,0.00086783303,"Pre-approved personal loan ready hai, bas Rs 1500 verification fee bharni hai. Aaj hi apply karein."
+challenge,challenge,en,1,0.00093848305,"This is Mumbai Cyber Crime. A parcel in your name with 5 passports and MDMA was seized. Stay on video call, you are under digital arrest. Do not tell family."
+challenge,challenge,hinglish,1,0.0010113895,"Sorry bhai galti se aapke account me 5000 transfer ho gaya. Please wapas bhej do, ye mere papa ka hospital ka paisa hai. Ye mera UPI hai."
+challenge,challenge,hinglish,1,0.0011676803,"Papa mera phone kharab ho gaya, ye naya number hai. Abhi 8000 bhej do na urgent hai, baad me baat karta hu."
+challenge,challenge,hinglish,1,0.0019279215,"Stock market tips group join karo, 500% return guaranteed. Admin ke bataye app me paisa daalo, withdrawal kabhi bhi."
+challenge,challenge,hinglish,1,0.004518947,Free laptop yojana 2026 ke liye registration shuru. Students apna naam aur Aadhaar number is form me bharein.
+challenge,challenge,hi,1,0.0059567504,"प्रिय ग्राहक, आपका बिजली कनेक्शन आज रात काट दिया जाएगा। तुरंत इस नंबर पर कॉल करें।"
+challenge,challenge,en,1,0.049221035,"Hello, I am Army officer posted in Jaipur, want to buy your sofa listed on OLX. I will pay advance through QR code, you just scan and enter PIN to receive."
+challenge,challenge,en,0,0.93643636,Train 12952 is running 40 minutes late. Expected arrival at New Delhi 08:55. -IRCTC
+challenge,challenge,en,0,0.929457,Reminder: your appointment with Dr. Mehta is tomorrow at 11:30 AM. Reply C to cancel.
+challenge,challenge,hi,0,0.8773663,आपका आधार अपडेट अनुरोध सफलतापूर्वक दर्ज हो गया है। स्थिति जानने के लिए आधिकारिक वेबसाइट देखें।
+challenge,challenge,hi,1,0.16616492,"आपके नाम से भेजे गए पार्सल में ड्रग्स मिले हैं। तुरंत वीडियो कॉल पर आएं, वरना आपको गिरफ्तार किया जाएगा।"

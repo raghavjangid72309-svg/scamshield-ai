@@ -1,0 +1,5 @@
+{
+  "model": "tfidf-logreg",
+  "C": 10,
+  "best_val_f1": 0.9393
+}
