@@ -94,7 +94,7 @@ export default function Home() {
               Check the message <span className="nowrap">before you pay.</span>
             </h1>
             <p className="lede">
-              Paste an SMS or WhatsApp message in English, Hindi or Hinglish. A model trained on 6,700 real and
+              Paste an SMS or WhatsApp message in English, Hindi or Hinglish. A model trained on 5,700 real and
               Indian-style messages scores it and marks the words that gave it away.
             </p>
           </div>
